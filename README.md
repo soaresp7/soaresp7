@@ -1,7 +1,7 @@
 
 # Olá, me chamo João Victor
 
-Estudante de Sistemas de informação da Universidade Federal dos Vales do Jequitinhonha e Mucuri, focado em desenvolvimento Backend. Atualmente, busco aprofundar meus conhecimentos na construção de aplicações robustas, APIs escaláveis e na integração eficiente com o ecossistema Frontend, como pretendo desenvolver o software por completo me aventuro no frontend também.
+Estudante de Sistemas de informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM), focado em desenvolvimento Backend. Atualmente, busco aprofundar meus conhecimentos na construção de aplicações robustas, APIs escaláveis e na integração eficiente com o ecossistema Frontend, como pretendo desenvolver o software por completo me aventuro no frontend também.
 
 ---
 
